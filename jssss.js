@@ -1,136 +1,181 @@
-const weddingCards = [
-    {
-        id: 1,
-        name: "Royal Golden Elegance",
-        style: "luxury",
-        price: 2500,
-        image: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=400&h=600&fit=crop&crop=center",
-        description: "A luxurious wedding card featuring golden accents and elegant typography, perfect for a grand celebration."
-    },
-    {
-        id: 2,
-        name: "Vintage Rose Garden",
-        style: "vintage",
-        price: 1800,
-        image: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=400&h=600&fit=crop&crop=center",
-        description: "A romantic vintage-inspired design with delicate rose patterns and soft pastel colors."
-    },
-    {
-        id: 3,
-        name: "Modern Minimalist Blush",
-        style: "modern",
-        price: 1200,
-        image: "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=600&fit=crop&crop=center",
-        description: "Clean and contemporary design with minimalist aesthetics and subtle blush tones."
-    },
-    {
-        id: 4,
-        name: "Traditional Paisley Heritage",
-        style: "traditional",
-        price: 2200,
-        image: "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=400&h=600&fit=crop&crop=center",
-        description: "Classic traditional design featuring intricate paisley patterns and rich cultural motifs."
-    },
-    {
-        id: 5,
-        name: "Ethereal Watercolor Dreams",
-        style: "modern",
-        price: 1500,
-        image: "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=600&fit=crop&crop=center",
-        description: "Dreamy watercolor design with flowing colors and artistic brushstrokes."
-    },
-    {
-        id: 6,
-        name: "Classic Ivory Sophistication",
-        style: "luxury",
-        price: 3000,
-        image: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=400&h=600&fit=crop&crop=center",
-        description: "Elegant ivory design with sophisticated details and premium finishing."
-    },
-    {
-        id: 7,
-        name: "Bohemian Wildflower",
-        style: "vintage",
-        price: 1600,
-        image: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=400&h=600&fit=crop&crop=center",
-        description: "Free-spirited bohemian design with wildflower patterns and earthy tones."
-    },
-    {
-        id: 8,
-        name: "Crystal Palace Grandeur",
-        style: "luxury",
-        price: 3500,
-        image: "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=400&h=600&fit=crop&crop=center",
-        description: "Opulent design with crystal-inspired elements and grand architectural details."
-    },
-    {
-        id: 9,
-        name: "Garden Party Pastels",
-        style: "modern",
-        price: 1400,
-        image: "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=600&fit=crop&crop=center",
-        description: "Fresh and cheerful design with pastel colors and garden party aesthetics."
-    },
-    {
-        id: 10,
-        name: "Royal Heritage Scroll",
-        style: "traditional",
-        price: 2800,
-        image: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=400&h=600&fit=crop&crop=center",
-        description: "Regal traditional design with heritage scroll patterns and royal motifs."
-    },
-    {
-        id: 11,
-        name: "Sunset Romance",
-        style: "vintage",
-        price: 1700,
-        image: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=400&h=600&fit=crop&crop=center",
-        description: "Romantic vintage design with warm sunset colors and nostalgic charm."
-    },
-    {
-        id: 12,
-        name: "Contemporary Geometric",
-        style: "modern",
-        price: 1300,
-        image: "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=600&fit=crop&crop=center",
-        description: "Modern geometric design with clean lines and contemporary patterns."
-    },
-    {
-        id: 13,
-        name: "Enchanted Forest",
-        style: "vintage",
-        price: 1900,
-        image: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=400&h=600&fit=crop&crop=center",
-        description: "Mystical forest design with magical elements and enchanting details."
-    },
-    {
-        id: 14,
-        name: "Art Deco Glamour",
-        style: "luxury",
-        price: 2600,
-        image: "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=400&h=600&fit=crop&crop=center",
-        description: "Glamorous Art Deco design with geometric patterns and luxurious details."
-    },
-    {
-        id: 15,
-        name: "Celestial Stars",
-        style: "modern",
-        price: 1800,
-        image: "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=600&fit=crop&crop=center",
-        description: "Starry night design with celestial elements and cosmic inspiration."
-    },
-    {
-        id: 16,
-        name: "Heritage Mandala",
-        style: "traditional",
-        price: 2400,
-        image: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=400&h=600&fit=crop&crop=center",
-        description: "Sacred mandala design with traditional patterns and spiritual significance."
-    }
-];
+// // const weddingCards = [
+// //     {
+// //         id: 1,
+// //         name: "Royal Golden Elegance",
+// //         style: "luxury",
+// //         price: 2500,
+// //         image: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=400&h=600&fit=crop&crop=center",
+// //         description: "A luxurious wedding card featuring golden accents and elegant typography, perfect for a grand celebration."
+// //     },
+// //     {
+// //         id: 2,
+// //         name: "Vintage Rose Garden",
+// //         style: "vintage",
+// //         price: 1800,
+// //         image: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=400&h=600&fit=crop&crop=center",
+// //         description: "A romantic vintage-inspired design with delicate rose patterns and soft pastel colors."
+// //     },
+// //     {
+// //         id: 3,
+// //         name: "Modern Minimalist Blush",
+// //         style: "modern",
+// //         price: 1200,
+// //         image: "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=600&fit=crop&crop=center",
+// //         description: "Clean and contemporary design with minimalist aesthetics and subtle blush tones."
+// //     },
+// //     {
+// //         id: 4,
+// //         name: "Traditional Paisley Heritage",
+// //         style: "traditional",
+// //         price: 2200,
+// //         image: "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=400&h=600&fit=crop&crop=center",
+// //         description: "Classic traditional design featuring intricate paisley patterns and rich cultural motifs."
+// //     },
+// //     {
+// //         id: 5,
+// //         name: "Ethereal Watercolor Dreams",
+// //         style: "modern",
+// //         price: 1500,
+// //         image: "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=600&fit=crop&crop=center",
+// //         description: "Dreamy watercolor design with flowing colors and artistic brushstrokes."
+// //     },
+// //     {
+// //         id: 6,
+// //         name: "Classic Ivory Sophistication",
+// //         style: "luxury",
+// //         price: 3000,
+// //         image: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=400&h=600&fit=crop&crop=center",
+// //         description: "Elegant ivory design with sophisticated details and premium finishing."
+// //     },
+// //     {
+// //         id: 7,
+// //         name: "Bohemian Wildflower",
+// //         style: "vintage",
+// //         price: 1600,
+// //         image: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=400&h=600&fit=crop&crop=center",
+// //         description: "Free-spirited bohemian design with wildflower patterns and earthy tones."
+// //     },
+// //     {
+// //         id: 8,
+// //         name: "Crystal Palace Grandeur",
+// //         style: "luxury",
+// //         price: 3500,
+// //         image: "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=400&h=600&fit=crop&crop=center",
+// //         description: "Opulent design with crystal-inspired elements and grand architectural details."
+// //     },
+// //     {
+// //         id: 9,
+// //         name: "Garden Party Pastels",
+// //         style: "modern",
+// //         price: 1400,
+// //         image: "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=600&fit=crop&crop=center",
+// //         description: "Fresh and cheerful design with pastel colors and garden party aesthetics."
+// //     },
+// //     {
+// //         id: 10,
+// //         name: "Royal Heritage Scroll",
+// //         style: "traditional",
+// //         price: 2800,
+// //         image: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=400&h=600&fit=crop&crop=center",
+// //         description: "Regal traditional design with heritage scroll patterns and royal motifs."
+// //     },
+// //     {
+// //         id: 11,
+// //         name: "Sunset Romance",
+// //         style: "vintage",
+// //         price: 1700,
+// //         image: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=400&h=600&fit=crop&crop=center",
+// //         description: "Romantic vintage design with warm sunset colors and nostalgic charm."
+// //     },
+// //     {
+// //         id: 12,
+// //         name: "Contemporary Geometric",
+// //         style: "modern",
+// //         price: 1300,
+// //         image: "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=600&fit=crop&crop=center",
+// //         description: "Modern geometric design with clean lines and contemporary patterns."
+// //     },
+// //     {
+// //         id: 13,
+// //         name: "Enchanted Forest",
+// //         style: "vintage",
+// //         price: 1900,
+// //         image: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=400&h=600&fit=crop&crop=center",
+// //         description: "Mystical forest design with magical elements and enchanting details."
+// //     },
+// //     {
+// //         id: 14,
+// //         name: "Art Deco Glamour",
+// //         style: "luxury",
+// //         price: 2600,
+// //         image: "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=400&h=600&fit=crop&crop=center",
+// //         description: "Glamorous Art Deco design with geometric patterns and luxurious details."
+// //     },
+// //     {
+// //         id: 15,
+// //         name: "Celestial Stars",
+// //         style: "modern",
+// //         price: 1800,
+// //         image: "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=600&fit=crop&crop=center",
+// //         description: "Starry night design with celestial elements and cosmic inspiration."
+// //     },
+// //     {
+// //         id: 16,
+// //         name: "Heritage Mandala",
+// //         style: "traditional",
+// //         price: 2400,
+// //         image: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=400&h=600&fit=crop&crop=center",
+// //         description: "Sacred mandala design with traditional patterns and spiritual significance."
+// //     },
+// //     {
+// //          id: 17,
+// //         name: "White Screen Printing Coin",
+// //         style: "whitescreenprintingcoin",
+// //         price: 450,
+// //         image: "images/WSPC/PhotoRoom_20210902_025617.png?w=400&amp;h=600&amp;fit=crop&amp;crop=center",
+// //         description: "Sacred mandala design with traditional patterns and spiritual significance.",
+// //         hasGallery: true
+// //     },
+// //     {
+    
+// //          id: 18,
+// //         name: "White Screen Printing Coin",
+// //         style: "whitescreenprintingcoin",
+// //         price: 450,
+// //         image: "images/PhotoRoom_20210902_025629.png?w=400&amp;h=600&amp;fit=crop&amp;crop=center",
+// //         description: "Sacred mandala design with traditional patterns and spiritual significance."
+
+
+// //     },
+// //     {
+    
+// //          id: 19,
+// //         name: "White Screen Printing Coin",
+// //         style: "whitescreenprintingcoin",
+// //         price: 450,
+// //         image: "images/PhotoRoom_20210902_025643.png?w=400&amp;h=600&amp;fit=crop&amp;crop=center",
+// //         description: "Sacred mandala design with traditional patterns and spiritual significance."
+
+
+// //     },
+// //     {
+    
+// //          id: 20,
+// //         name: "White Screen Printing Coin",
+// //         style: "whitescreenprintingcoin",
+// //         price: 450,
+// //         image: "images/PhotoRoom_20210902_025656.png?w=400&amp;h=600&amp;fit=crop&amp;crop=center",
+// //         description: "Sacred mandala design with traditional patterns and spiritual significance."
+
+
+// //     }
+// // ];
+
+
 
 let currentSection = 'home';
-let cart = JSON.parse(localStorage.getItem('cart')) || [];
+let cart = [];
+// let cart = JSON.parse(localStorage.getItem('cart')) || [];
 let filteredProducts = [...weddingCards];
 let currentProduct = null;
 
@@ -148,6 +193,7 @@ const elements = {
     productsGrid: document.getElementById('productsGrid'),
     searchInput: document.getElementById('searchInput'),
     styleFilter: document.getElementById('styleFilter'),
+    colorFilter: document.getElementById('colorFilter'),
     sortSelect: document.getElementById('sortSelect'),
     shopNowBtn: document.getElementById('shopNowBtn'),
     noResults: document.getElementById('noResults'),
@@ -235,7 +281,14 @@ function setupEventListeners() {
 
     // Filter and sort
     elements.styleFilter?.addEventListener('change', handleFilters);
+    elements.colorFilter?.addEventListener('change', handleFilters);
     elements.sortSelect?.addEventListener('change', handleFilters);
+    
+    // Modal close button
+    elements.modalClose?.addEventListener('click', closeModal);
+    
+    // Modal add to cart button
+    elements.modalAddToCart?.addEventListener('click', handleModalAddToCart);
 
     // Checkout button
     elements.checkoutBtn?.addEventListener('click', () => {
@@ -434,79 +487,6 @@ function updateNavigation() {
     });
 }
 
-// Product Rendering
-function renderProducts() {
-    if (!elements.productsGrid) return;
-    
-    elements.productsGrid.innerHTML = '';
-    
-    if (filteredProducts.length === 0) {
-        elements.noResults.style.display = 'block';
-        return;
-    }
-    
-    elements.noResults.style.display = 'none';
-    
-    filteredProducts.forEach(product => {
-        const productCard = createProductCard(product);
-        elements.productsGrid.appendChild(productCard);
-    });
-}
-
-function createProductCard(product) {
-    const card = document.createElement('div');
-    card.className = 'product-card';
-    card.innerHTML = `
-        <img src="${product.image}" alt="${product.name}" class="product-image" loading="lazy" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjYwMCIgdmlld0JveD0iMCAwIDQwMCA2MDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iNjAwIiBmaWxsPSIjRjVGNUY1Ii8+CjxwYXRoIGQ9Ik0yMDAgMzAwTDE1MCAyNTBIMjUwTDIwMCAzMDBaIiBmaWxsPSIjREREREREIi8+Cjx0ZXh0IHg9IjIwMCIgeT0iMzUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTk5OTk5IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTQiPldlZGRpbmcgQ2FyZDwvdGV4dD4KPC9zdmc+'">
-        <div class="product-info">
-            <h3 class="product-name">${product.name}</h3>
-            <p class="product-style">${product.style}</p>
-            <p class="product-price">₹${product.price.toLocaleString()}</p>
-            <button class="add-to-cart-button" onclick="addToCart(${product.id})">
-                <i class="fas fa-shopping-bag"></i>
-                Add to Cart
-            </button>
-        </div>
-    `;
-    
-    // Add click event for modal (excluding the button)
-    card.addEventListener('click', (e) => {
-        if (!e.target.closest('.add-to-cart-button')) {
-            openProductModal(product);
-        }
-    });
-    
-    return card;
-}
-
-// Product Modal
-function openProductModal(product) {
-    currentProduct = product;
-    
-    elements.modalImage.src = product.image;
-    elements.modalImage.alt = product.name;
-    elements.modalTitle.textContent = product.name;
-    elements.modalPrice.textContent = `₹${product.price.toLocaleString()}`;
-    elements.modalStyle.textContent = product.style;
-    elements.modalDescription.textContent = product.description;
-    
-    elements.productModal.style.display = 'flex';
-    document.body.style.overflow = 'hidden';
-}
-
-function closeModal() {
-    elements.productModal.style.display = 'none';
-    document.body.style.overflow = 'auto';
-    currentProduct = null;
-}
-
-function handleModalAddToCart() {
-    if (currentProduct) {
-        addToCart(currentProduct.id);
-        closeModal();
-    }
-}
-
 // Search and Filter Functionality
 function handleSearch() {
     const searchTerm = elements.searchInput.value.toLowerCase().trim();
@@ -533,6 +513,12 @@ function applyFilters(searchTerm = '') {
     const styleFilter = elements.styleFilter.value;
     if (styleFilter) {
         filtered = filtered.filter(product => product.style === styleFilter);
+    }
+    
+    // Apply color filter
+    const colorFilter = elements.colorFilter.value;
+    if (colorFilter) {
+        filtered = filtered.filter(product => product.color === colorFilter);
     }
     
     // Apply sorting
@@ -567,7 +553,7 @@ function addToCart(productId) {
         cart.push({ ...product, quantity: 1 });
         showToast('Item added to cart!', 'success');
     }
-    
+    // console.log("cart:",cart);
     updateCartDisplay();
     saveCartToStorage();
 }
@@ -951,3 +937,295 @@ window.updateQuantity = updateQuantity;
 window.showSection = showSection;
 window.openProductModal = openProductModal;
 window.closeModal = closeModal;
+window.changeImage = changeImage;
+window.scrollThumbnails = scrollThumbnails;
+window.checkScroll = checkScroll;
+window.handleModalAddToCart = handleModalAddToCart;
+window.createGallery = createGallery;
+
+
+// Product Rendering
+function renderProducts() {
+    if (!elements.productsGrid) return;
+    
+    elements.productsGrid.innerHTML = '';
+    
+    if (filteredProducts.length === 0) {
+        elements.noResults.style.display = 'block';
+        return;
+    }
+    
+    elements.noResults.style.display = 'none';
+    
+    filteredProducts.forEach(product => {
+        const productCard = createProductCard(product);
+        elements.productsGrid.appendChild(productCard);
+    });
+}
+
+function createProductCard(product) {
+    const card = document.createElement('div');
+    card.className = 'product-card';
+    
+    // Get all color variants for this product design
+    const colorVariants = weddingCards.filter(p => p.name === product.name && p.style === product.style);
+    const colorSwatches = createColorSwatches(product.id, colorVariants, product.color);
+    
+    // Check if this product should have a gallery
+    const hasGallery = product.hasGallery || (product.images && product.images.length > 0);
+    
+    if (hasGallery) {
+        // Create gallery for products with multiple images
+        const images = product.images || [product.image];
+        const thumbnails = images.map((img, i) => `
+            <img src="${img}" 
+                 class="thumbnail ${i === 0 ? 'active' : ''}"
+                 onclick="changeMainImage(${product.id}, '${img}', this)">
+        `).join('');
+        
+        card.innerHTML = `
+            <img id="main-img-${product.id}" src="${images[0]}" class="product-image" alt="${product.name}" loading="lazy" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjYwMCIgdmlld0JveD0iMCAwIDQwMCA2MDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iNjAwIiBmaWxsPSIjRjVGNUY1Ii8+CjxwYXRoIGQ9Ik0yMDAgMzAwTDE1MCAyNTBIMjUwTDIwMCAzMDBaIiBmaWxsPSIjREREREREIi8+Cjx0ZXh0IHg9IjIwMCIgeT0iMzUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTk5OTk5IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTQiPldlZGRpbmcgQ2FyZDwvdGV4dD4KPC9zdmc+'">
+            
+            <div class="thumbnail-container">
+                <button class="arrow" onclick="scrollThumbnails(${product.id}, -1)">&#10094;</button>
+                <div class="thumbnail-gallery" id="gallery-${product.id}">
+                    ${thumbnails}
+                </div>
+                <button class="arrow" onclick="scrollThumbnails(${product.id}, 1)">&#10095;</button>
+            </div>
+            
+            ${colorSwatches}
+            
+            <div class="product-info">
+                <h3 class="product-name">${product.name}</h3>
+                <p class="product-style">${product.style}</p>
+                <p class="product-color">Color: ${product.color}</p>
+                <p class="product-price">₹${product.price.toLocaleString()}</p>
+                <button class="add-to-cart-button" onclick="addToCart(${product.id})">
+                    <i class="fas fa-shopping-bag"></i>
+                    Add to Cart
+                </button>
+            </div>
+        `;
+    } else {
+        // Standard product card for other products
+        card.innerHTML = `
+            <img id="main-img-${product.id}" src="${product.image}" alt="${product.name}" class="product-image" loading="lazy" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjYwMCIgdmlld0JveD0iMCAwIDQwMCA2MDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iNjAwIiBmaWxsPSIjRjVGNUY1Ii8+CjxwYXRoIGQ9Ik0yMDAgMzAwTDE1MCAyNTBIMjUwTDIwMCAzMDBaIiBmaWxsPSIjREREREREIi8+Cjx0ZXh0IHg9IjIwMCIgeT0iMzUwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTk5OTk5IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTQiPldlZGRpbmcgQ2FyZDwvdGV4dD4KPC9zdmc+'">
+            
+            ${colorSwatches}
+            
+            <div class="product-info">
+                <h3 class="product-name">${product.name}</h3>
+                <p class="product-style">${product.style}</p>
+                <p class="product-color">Color: ${product.color}</p>
+                <p class="product-price">₹${product.price.toLocaleString()}</p>
+                <button class="add-to-cart-button" onclick="addToCart(${product.id})">
+                    <i class="fas fa-shopping-bag"></i>
+                    Add to Cart
+                </button>
+            </div>
+        `;
+    }
+    
+    // Add click event for modal (excluding the button)
+    card.addEventListener('click', (e) => {
+        if (!e.target.closest('.add-to-cart-button') && !e.target.closest('.thumbnail-container')) {
+            openProductModal(product);
+        }
+    });
+    
+    return card;
+}
+
+// Create color swatches for product variants
+function createColorSwatches(productId, colorVariants, currentColor) {
+    if (colorVariants.length <= 1) return '';
+    
+    const swatches = colorVariants.map(variant => {
+        const isActive = variant.color === currentColor ? 'active' : '';
+        const colorClass = `color-${variant.color.replace('-', '-')}`;
+        const colorName = variant.color.charAt(0).toUpperCase() + variant.color.slice(1).replace('-', ' ');
+        
+        return `
+            <div class="color-swatch ${colorClass} ${isActive}" 
+                 title="${colorName}"
+                 onclick="changeProductColor(${productId}, '${variant.color}', ${variant.id})">
+            </div>
+        `;
+    }).join('');
+    
+    return `
+        <div class="color-swatches">
+            ${swatches}
+        </div>
+    `;
+}
+
+// Change product color and update preview
+function changeProductColor(productId, newColor, newProductId) {
+    // Find the new product variant
+    const newProduct = weddingCards.find(p => p.id === newProductId);
+    if (!newProduct) return;
+    
+    // Update the main image with the actual colored image
+    const mainImg = document.getElementById(`main-img-${productId}`);
+    if (mainImg) {
+        // Update to the new colored image
+        mainImg.src = newProduct.image;
+        mainImg.alt = newProduct.name;
+    }
+    
+    // Update color swatches
+    const swatches = document.querySelectorAll(`[onclick*="changeProductColor(${productId}"]`);
+    swatches.forEach(swatch => {
+        swatch.classList.remove('active');
+        if (swatch.getAttribute('onclick').includes(`'${newColor}'`)) {
+            swatch.classList.add('active');
+        }
+    });
+    
+    // Update product info
+    const productCard = mainImg.closest('.product-card');
+    if (productCard) {
+        const colorText = productCard.querySelector('.product-color');
+        if (colorText) {
+            colorText.textContent = `Color: ${newColor}`;
+        }
+        
+        const priceText = productCard.querySelector('.product-price');
+        if (priceText) {
+            priceText.textContent = `₹${newProduct.price.toLocaleString()}`;
+        }
+        
+        // Update add to cart button to use new product ID
+        const addToCartBtn = productCard.querySelector('.add-to-cart-button');
+        if (addToCartBtn) {
+            addToCartBtn.setAttribute('onclick', `addToCart(${newProductId})`);
+        }
+    }
+}
+
+// Gallery Functions
+function changeMainImage(productId, imgSrc, thumbElement) {
+  const mainImageId = productId === 'modal' ? 'modal-main-img' : `main-img-${productId}`;
+  const mainImage = document.getElementById(mainImageId);
+  
+  if (mainImage) {
+    mainImage.src = imgSrc;
+  }
+
+  const thumbnails = thumbElement.parentNode.querySelectorAll(".thumbnail");
+  thumbnails.forEach(t => t.classList.remove("active"));
+  thumbElement.classList.add("active");
+}
+
+// Scroll Thumbnails
+function scrollThumbnails(productId, direction) {
+  const galleryId = productId === 'modal' ? 'modal-gallery' : `gallery-${productId}`;
+  const gallery = document.getElementById(galleryId);
+  
+  if (gallery) {
+    const scrollAmount = 120;
+    gallery.scrollLeft += direction * scrollAmount;
+  }
+}
+
+// Add to Cart
+function addToCart(productId) {
+  const product = weddingCards.find(p => p.id === productId);
+  if (!product) return;
+
+  const existing = cart.find(item => item.id === productId);
+  if (existing) {
+    existing.quantity += 1;
+  } else {
+    cart.push({ ...product, quantity: 1 });
+  }
+
+  updateCartDisplay();
+  showToast(product.name + " added to cart!");
+}
+
+// Toast Notification
+function showToast(message) {
+  const toast = document.createElement("div");
+  toast.className = "toast show";
+  toast.innerHTML = `<div class="toast-content">${message}</div>`;
+  document.body.appendChild(toast);
+
+  setTimeout(() => {
+    toast.remove();
+  }, 2000);
+}
+
+// Product Modal
+function openProductModal(product) {
+    currentProduct = product;
+    
+    // Check if this product should have a gallery
+    const hasGallery = product.hasGallery || (product.images && product.images.length > 0);
+    
+    if (hasGallery) {
+        // Create gallery for products with multiple images
+        const images = product.images || [product.image];
+        const thumbnails = images.map((img, i) => `
+            <img src="${img}" 
+                 class="thumbnail ${i === 0 ? 'active' : ''}"
+                 onclick="changeMainImage('modal', '${img}', this)">
+        `).join('');
+        
+        // Update modal content with gallery
+        const modalImageContainer = elements.modalImage.parentElement;
+        modalImageContainer.innerHTML = `
+            <img id="modal-main-img" src="${images[0]}" alt="${product.name}" class="modal-image">
+            <div class="thumbnail-container">
+                <button class="arrow" onclick="scrollThumbnails('modal', -1)">&#10094;</button>
+                <div class="thumbnail-gallery" id="modal-gallery">
+                    ${thumbnails}
+                </div>
+                <button class="arrow" onclick="scrollThumbnails('modal', 1)">&#10095;</button>
+            </div>
+        `;
+    } else {
+        // Standard product modal
+        elements.modalImage.src = product.image;
+        elements.modalImage.alt = product.name;
+    }
+    
+    elements.modalTitle.textContent = product.name;
+    elements.modalPrice.textContent = `₹${product.price.toLocaleString()}`;
+    elements.modalStyle.textContent = product.style;
+    elements.modalDescription.textContent = product.description;
+    
+    // Add color swatches to modal
+    const colorVariants = weddingCards.filter(p => p.name === product.name && p.style === product.style);
+    const modalSwatches = createColorSwatches(`modal-${product.id}`, colorVariants, product.color);
+    
+    // Find or create swatches container in modal
+    let swatchesContainer = elements.modalContent.querySelector('.modal-color-swatches');
+    if (!swatchesContainer) {
+        swatchesContainer = document.createElement('div');
+        swatchesContainer.className = 'modal-color-swatches';
+        elements.modalContent.querySelector('.modal-details').insertBefore(swatchesContainer, elements.modalDescription);
+    }
+    swatchesContainer.innerHTML = modalSwatches;
+    
+    elements.productModal.style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+    elements.productModal.style.display = 'none';
+    document.body.style.overflow = 'auto';
+    currentProduct = null;
+}
+
+function handleModalAddToCart() {
+    if (currentProduct) {
+        addToCart(currentProduct.id);
+        closeModal();
+    }
+}
+
+// Run
+renderProducts();
